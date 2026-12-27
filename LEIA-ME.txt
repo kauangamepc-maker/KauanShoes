@@ -1,0 +1,7 @@
+KAUAN SHOES
+
+Trocar produtos: edite só o arquivo produtos.js (as instruções estão no começo dele).
+Banners do início e fotos das categorias: também ficam no produtos.js.
+Fotos: coloque na pasta "fotos".
+Publicar: envie esta pasta inteira para a hospedagem (Cloudflare, Netlify ou GitHub).
+Quando colocar os produtos reais, apague o texto de "aviso" no produtos.js, deixando "".

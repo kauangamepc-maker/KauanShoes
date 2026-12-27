@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kauan Shoes</title>
+<meta name="claude:search" content="Loja online de calçados por encomenda em preto e branco, com banners grandes, busca pelo número do pé, vitrine com filtros, favoritos, página de produto em tela cheia e carrinho. O cliente escolhe cor e número, vê o preço no Pix ou no cartão e envia o pedido pelo WhatsApp. Catálogo, e-commerce de tênis, chinelos e meias.">
+<meta name="description" content="Tênis, chinelos e meias por encomenda em Ibiúna-SP. Frete incluso, prazo de cerca de 5 dias e pelo menos 10% de desconto no Pix.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="fotos/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="fotos/icone.png">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- ============ VITRINE ============ -->
+<div id="lista">
+  <header class="topo"><div class="miolo linha">
+    <span class="marca"><img src="fotos/logo-branca.svg" alt="Kauan Shoes" width="368" height="91"></span>
+    <nav aria-label="Principal"><button type="button" class="ico" data-a="ir-busca" aria-label="Buscar"></button><button type="button" class="ico coracao" data-a="favs"></button><a class="sacola ico" href="#carrinho" data-a="carrinho"></a></nav>
+  </div></header>
+
+  <section class="heroi" aria-label="Destaques da loja">
+    <div class="trilho" id="trilho"></div>
+    <div class="passos miolo" id="passos"></div>
+  </section>
+
+  <ul class="selos">
+    <li><b>Frete incluso</b>em todos os preços</li>
+    <li><b>5 dias</b>prazo aproximado</li>
+    <li><b>10% off</b>ou mais no Pix</li>
+  </ul>
+
+  <section class="faixa miolo" id="achar">
+    <h2>Qual é o seu número?</h2>
+    <p class="sub">Toque nele e veja só o que tem para o seu pé.</p>
+    <div class="numeros" id="numeros"></div>
+    <button type="button" class="link" data-a="guia">Não sei meu número</button>
+  </section>
+
+  <section class="faixa miolo">
+    <h2>Escolha seu estilo</h2>
+    <div class="blocos" id="blocos"></div>
+  </section>
+
+  <section class="faixa" id="sec-destaque">
+    <h2 class="miolo">Em destaque</h2>
+    <div class="esteira" id="destaques"></div>
+  </section>
+
+  <section class="faixa" id="sec-vistos" hidden>
+    <h2 class="miolo">Vistos por você</h2>
+    <div class="esteira pequena" id="vistos"></div>
+  </section>
+
+  <div id="barra" inert>
+    <div class="linha">
+      <input id="busca2" type="search" placeholder="Buscar" aria-label="Buscar por nome" autocomplete="off">
+      <button type="button" class="ico coracao" data-a="favs"></button><a class="sacola ico" href="#carrinho" data-a="carrinho"></a>
+    </div>
+    <div class="abas" role="group" aria-label="Categorias"></div>
+  </div>
+
+  <main class="faixa miolo" id="colecao">
+    <h2>Toda a coleção</h2>
+    <div class="filtros">
+      <input id="busca" type="search" placeholder="Buscar pelo nome" aria-label="Buscar por nome" autocomplete="off">
+      <div class="chips" role="group" aria-label="Categorias"></div>
+    </div>
+    <div class="conta"><span id="conta" aria-live="polite"></span><button type="button" class="filtrar" data-a="filtros" id="abre-filtros"></button></div>
+    <div class="ativos" id="ativos"></div>
+    <p class="aviso-loja" id="aviso-loja" hidden></p>
+    <div class="grade" id="grade"></div>
+  </main>
+
+  <section class="regras">
+    <div class="miolo">
+      <h2>Do pedido à entrega</h2>
+      <ol>
+        <li><b>Escolha</b>Coloque no carrinho o modelo, a cor e o número e envie tudo pelo WhatsApp.</li>
+        <li><b>Pague metade</b>A primeira metade confirma a encomenda, no Pix ou no cartão.</li>
+        <li><b>Aguarde</b>O prazo é de cerca de 5 dias, com frete já incluso no preço.</li>
+        <li><b>Receba</b>A outra metade fica para a entrega.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faixa miolo duvidas">
+    <h2>Dúvidas</h2>
+    <div>
+      <details><summary>Quanto tempo demora?</summary><p>O prazo é de cerca de 5 dias depois da confirmação da encomenda.</p></details>
+      <details><summary>O frete é cobrado à parte?</summary><p>Não. O frete já está incluso no preço de todos os produtos.</p></details>
+      <details><summary>Como funciona o pagamento?</summary><p>Metade antes, para confirmar a encomenda, e metade na entrega. No Pix o desconto é de pelo menos 10%. No cartão, vai de 8% em 1x até o preço cheio em 5x.</p></details>
+      <details><summary>Posso trocar?</summary><p>A troca é feita apenas por defeito, ou por modelo igual se houver em estoque. Confira a cor e o número antes de enviar o pedido.</p></details>
+      <details><summary>Posso comprar só meia?</summary><p>A meia vai junto com um calçado. É só colocar os dois no carrinho.</p></details>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <div class="miolo">
+      <p>Calçados por encomenda<br>em Ibiúna-SP</p>
+      <a class="btn claro" id="zap" target="_blank" rel="noopener">WhatsApp (15) 98807-2102</a>
+    </div>
+    <div class="gigante"><img src="fotos/logo-branca.svg" alt="" width="368" height="91" loading="lazy"></div>
+  </footer>
+</div>
+
+<!-- ============ PÁGINA DO PRODUTO ============ -->
+<div id="produto" class="tela" hidden></div>
+
+<!-- ============ CARRINHO ============ -->
+<div id="carrinho-tela" class="tela" hidden></div>
+
+<!-- ============ FOTO AMPLIADA ============ -->
+<div id="zoom" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+  <button type="button" data-a="fecha-zoom">Fechar</button>
+  <div class="rolo"><img alt=""></div>
+  <p>Toque na foto para aproximar ou afastar</p>
+</div>
+
+<!-- ============ GAVETA (filtros e guia de tamanho) ============ -->
+<dialog id="gaveta" aria-labelledby="gav-t"></dialog>
+
+<noscript><p style="padding:20px">Ative o JavaScript para ver os produtos, ou chame no WhatsApp (15) 98807-2102.</p></noscript>
+<script src="produtos.js"></script>
+<script src="loja.js"></script>
+</body>
+</html>
